@@ -1,0 +1,93 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #F5F3FF;
+    color: #333333;
+}
+
+/* Header styling */
+#main-header {
+    background-color: #4C1D95;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Main heading */
+h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+/* All section headings */
+h2 {
+    color: rgb(109, 40, 217);
+    text-align: center;
+    text-decoration: underline;
+}
+
+/* Event headings */
+h3 {
+    color: hsl(270, 70%, 40%);
+}
+
+/* Section width */
+section {
+    width: 80%;
+    margin: 20px auto;
+}
+
+/* Event card design */
+.event-card {
+    background-color: white;
+    border: 2px solid #C4B5FD;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px;
+}
+
+/* Card hover effect */
+.event-card:hover {
+    box-shadow: 0 4px 10px rgba(76, 29, 149, 0.2);
+}
+
+/* Contact list */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Contact list items */
+li {
+    background-color: white;
+    border-left: 4px solid #7C3AED;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+/* Buttons */
+button {
+    background-color: #6D28D9;
+    color: white;
+    padding: 0.7em 1.5em;
+    border: none;
+    border-radius: 8px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #4C1D95;
+}
+
+/* Footer */
+footer {
+    background-color: #2E1065;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
